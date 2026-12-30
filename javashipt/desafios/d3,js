@@ -1,0 +1,10 @@
+// calculando a média
+// entreda e conversaõ
+const nota1 = number(Prompt("digite a primeira nota:"));
+const nota2 = number(Prompt("digite a segunda nota:"));
+
+//processamento
+const media = (nota1 + nota2)/ 2;
+
+//saida
+console.log("a media das notas é:", media);
